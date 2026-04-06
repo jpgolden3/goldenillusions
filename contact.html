@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | Golden Illusions Photography</title>
+  <meta name="description" content="Contact Golden Illusions Photography in Rochester, MN. Call or email Jessica Golden to book your session."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">HOME</a>
+      <div class="nav-dropdown">
+        <a href="portfolio.html" class="nav-link">PORTFOLIO</a>
+        <div class="dropdown-menu">
+          <a href="wedding.html">Wedding</a>
+          <a href="family.html">Family</a>
+          <a href="baby.html">Baby</a>
+          <a href="graduation.html">Graduation</a>
+          <a href="nature.html">Nature</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="pricing.html" class="nav-link">PRICING</a>
+        <div class="dropdown-menu">
+          <a href="pricing-wedding.html">Wedding Photography</a>
+          <a href="pricing-family.html">Family Portrait Session</a>
+          <a href="pricing-baby.html">Baby Portrait Session</a>
+          <a href="pricing-senior.html">Senior Portrait Session</a>
+          <a href="pricing-other.html">Other Photography Services</a>
+        </div>
+      </div>
+      <a href="contact.html" class="nav-link active">CONTACT</a>
+      <a href="about.html" class="nav-link">ABOUT</a>
+      <a href="https://app.acuityscheduling.com/" target="_blank" class="nav-link nav-book">BOOK ONLINE</a>
+    </nav>
+    <div class="site-title-wrap">
+      <h1 class="site-title">Golden Illusions Photography</h1>
+      <p class="site-tagline">FAMILY, WEDDING, NEW BORN, GRADUATION, EVENT</p>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('https://static.wixstatic.com/media/472ff4_c7081089dc5342f38952da43f9174ad7~mv2_d_5472_3648_s_4_2.jpg/v1/fill/w_3456,h_1574,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/472ff4_c7081089dc5342f38952da43f9174ad7~mv2_d_5472_3648_s_4_2.jpg');"></div>
+    <div class="page-hero-overlay"></div>
+  </section>
+
+  <div class="contact-page">
+    <h2>I would love to hear from you!</h2>
+    <div class="contact-phone">
+      <a href="tel:5073983167">(507) 398-3167</a>
+    </div>
+
+    <!-- Formspree-compatible contact form — update action URL with your Formspree endpoint -->
+    <form class="contact-form" action="https://formspree.io/f/goldenillusions" method="POST">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required/>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" required/>
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000"/>
+      </div>
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="Wedding, Family Session, etc."/>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Tell us about your session..."></textarea>
+      </div>
+      <button type="submit" class="form-submit">Send Message</button>
+      <p class="form-note">Or email directly: <a href="mailto:goldenillusions@gmail.com">goldenillusions@gmail.com</a></p>
+    </form>
+  </div>
+
+  <section class="contact-bar">
+    <p>Golden Illusions Photography &nbsp;|&nbsp; Jessica Golden &nbsp;|&nbsp; <a href="tel:5073983167">(507) 398-3167</a> &nbsp;|&nbsp; <a href="mailto:goldenillusions@gmail.com">goldenillusions@gmail.com</a></p>
+  </section>
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Golden Illusions Photography &mdash; Rochester, MN</p>
+    <p><a href="contact.html">Contact Us</a> &nbsp;|&nbsp; <a href="https://app.acuityscheduling.com/" target="_blank">Book Online</a></p>
+  </footer>
+  <script src="js/nav.js"></script>
+</body>
+</html>
